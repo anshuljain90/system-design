@@ -9,6 +9,13 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 ## [Unreleased]
 
 
+## [0.1.1] - 2026-03-19
+
+### Changed
+
+- **problems.md** — Added a "Solution" column to all 15 problem tables (problems 1–67) with direct markdown links to each solution file for quick navigation.
+
+
 ## [0.1.0] - 2026-03-18
 
 ### Added
@@ -51,5 +58,6 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
   - 30_Ticket-Booking, 35_Dropbox, 36_Google-Docs, 37_Distributed-Cloud-Storage
   - 43_Stock-Exchange, 52_Distributed-Locking-Service, 53_Code-Deployment-System, 61_Distributed-Web-Crawler
 
-[unreleased]: https://github.com/anshuljain90/system-design/compare/v0.1.0...main
+[unreleased]: https://github.com/anshuljain90/system-design/compare/v0.1.1...main
+[0.1.1]: https://github.com/anshuljain90/system-design/compare/v0.1.0...v0.1.1
 [0.1.0]: https://github.com/anshuljain90/system-design/commits/v0.1.0
